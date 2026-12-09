@@ -1,0 +1,9 @@
+CREATE DATABASE Practice_Club;
+
+CREATE TABLE Student(
+ID_Student INT PRIMARY KEY, 
+Nom VARCHAR(10), 
+Person VARCHAR(10), 
+Age INT(3) CHECK( Age >13 && Age< 25),
+Datenais DATE CHRCK Datenais<"2002-01-01"
+);
