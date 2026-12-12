@@ -1,0 +1,5 @@
+The Team table is an important part of the the Club_PracticeStudy Database.
+the team must have a derminated number of students from the Students table.
+Team team must have one score. 
+The score of team is the sum of the students score's.
+The team 
